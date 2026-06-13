@@ -1,0 +1,102 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    text-align: center;
+    background-color: rgb(229, 212, 237);
+}
+
+/* masage area*/
+.msgCont {
+    margin-top: 380px;
+    margin-bottom: 400px;
+    font-size: 6vmin;
+    color: black;
+
+}
+
+.hide {
+    display: none;
+}
+
+.newbutt {
+    margin-top: 20px;
+    font-size: 2.5vmin;
+    height: 10vmin;
+    width: 18vmin;
+    border-radius: 1rem;
+    border: none;
+    box-shadow: 0px 0px 10px rgb(73, 73, 73);
+}
+
+/*main area*/
+h1 {
+    padding-top: 30px;
+    font-size: 6vmin;
+}
+
+.container {
+    /* background-color: rgb(135, 31, 31); */
+    height: 70vhf;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 30px;
+}
+
+.Game {
+    height: 60vmin;
+    width: 60vmin;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5vmin;
+}
+
+.box {
+    height: 18vmin;
+    width: 18vmin;
+    border-radius: 1rem;
+    border: none;
+    box-shadow: 0px 0px 10px rgb(73, 73, 73);
+    font-size: 8vmin;
+    background-color: white;
+    color: black;
+
+}
+
+
+/* reset button */
+.reset {
+    margin-top: 80px;
+    margin-bottom: 20px;
+    height: 100px;
+    width: 100px;
+    border-radius: 1rem;
+    border: none;
+    background-color: white;
+    box-shadow: 0px 0px 10px rgb(73, 73, 73);
+}
+
+.reset i {
+    color: black;
+    font-size: 40px;
+}
+
+.but {
+    color: #090909;
+    border-radius: 0.5em;
+    background: #e8e8e8;
+    cursor: pointer;
+    border: 1px solid #e8e8e8;
+    transition: all 0.3s;
+    box-shadow: 6px 6px 12px #c5c5c5, -4px -4px 12px #ffffff;
+}
+
+.but:active {
+    color: #666;
+    box-shadow: inset 4px 4px 12px #c5c5c5, inset -0px -0px 0px #ffffff;
+}
